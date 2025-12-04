@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gitee云端跨设备网页</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 微软雅黑, Arial, sans-serif;
+            background: linear-gradient(135deg, #e8f4f8 0%, #f0f8fb 100%);
+            min-height: 100vh;
+            padding: 30px 20px;
+            color: #2d3748;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #c72c41; /* Gitee主题色 */
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 16px;
+            color: #718096;
+            margin-bottom: 40px;
+        }
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #f8f9fa;
+        }
+        .feature-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            color: #c72c41; /* Gitee主题色 */
+            margin-top: 3px;
+        }
+        .feature-content h3 {
+            color: #2d3748;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+        .feature-content p {
+            color: #4a5568;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .link-box {
+            margin: 40px 0;
+            padding: 20px;
+            background-color: #fdf2f8;
+            border-radius: 8px;
+            border-left: 4px solid #c72c41; /* Gitee主题色 */
+            text-align: center;
+        }
+        .link-box h3 {
+            color: #9f2b68;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .link-code {
+            background-color: white;
+            padding: 12px 15px;
+            border-radius: 6px;
+            font-family: monospace;
+            color: #e53e3e;
+            display: inline-block;
+            word-break: break-all;
+            max-width: 100%;
+            font-size: 14px;
+        }
+        .gitee-tip {
+            background-color: #f5fafe;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-size: 14px;
+            color: #2b6cb0;
+            text-align: center;
+        }
+        .note {
+            text-align: center;
+            font-size: 14px;
+            color: #718096;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 Gitee云端跨设备网页</h1>
+        <p class="subtitle">国内访问更快！换电脑也能通过同一个链接直接打开</p>
+        
+        <div class="feature">
+            <div class="feature-icon">✅</div>
+            <div class="feature-content">
+                <h3>跨设备无缝访问</h3>
+                <p>电脑、手机、平板，任何设备只要有浏览器就能打开</p>
+            </div>
+        </div>
+        
+        <div class="feature">
+            <div class="feature-icon">🔗</div>
+            <div class="feature-content">
+                <h3>固定唯一链接</h3>
+                <p>一个链接永久使用，无需每次修改路径</p>
+            </div>
+        </div>
+        
+        <div class="feature">
+            <div class="feature-icon">🚀</div>
+            <div class="feature-content">
+                <h3>零额外操作</h3>
+                <p>无需运行Python、服务器，直接复制链接打开</p>
+            </div>
+        </div>
+        
+        <div class="feature">
+            <div class="feature-icon">💾</div>
+            <div class="feature-content">
+                <h3>永久免费托管</h3>
+                <p>Gitee免费提供服务，国内访问速度快、稳定</p>
+            </div>
+        </div>
+        
+        <div class="gitee-tip">
+            <strong>✨ Gitee优势：</strong> 国内服务器，访问速度比GitHub快5-10倍，无需科学上网
+        </div>
+        
+        <div class="link-box">
+            <h3>你的专属访问链接（部署后替换为实际链接）</h3>
+            <div class="link-code">https://你的用户名.gitee.io/你的仓库名/</div>
+        </div>
+        
+        <p class="note">提示：修改网页内容后重新上传到Gitee，刷新链接即可看到更新</p>
+    </div>
+</body>
+</html>
